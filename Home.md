@@ -31,4 +31,4 @@ npx install-peerdeps --dev eslint-config-nextjs
 }
 ```
 
-Then same as follow husky configuration.
+Then follow same as reactjs husky configuration.
